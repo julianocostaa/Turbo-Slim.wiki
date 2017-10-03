@@ -6,6 +6,5 @@ Youtube:[https://www.youtube.com/watch?v=UVsWjsDs76Q](https://www.youtube.com/wa
 About.me:[https://about.me/juliacosta](https://about.me/juliacosta) <br/>
 Github:[https://github.com/julianocostaa/Turbo-Slim/wiki/Contatos](https://github.com/julianocostaa/Turbo-Slim/wiki/Contatos) <br/>
 Tumblr:[https://our-furiousbouquetchaos-posts.tumblr.com/](https://our-furiousbouquetchaos-posts.tumblr.com/)<br/> 
-Flickr:[https://www.flickr.com/photos/151917194@N03/37451303742/in/dateposted-public/]
-(https://www.flickr.com/photos/151917194@N03/37451303742/in/dateposted-public/)<br/>
+Flickr:(https://www.flickr.com/photos/151917194@N03/37451303742/in/dateposted-public/)<br/>
 Pintrest:[https://br.pinterest.com/pin/863776403503224480/](https://br.pinterest.com/pin/863776403503224480/)<br/> 
